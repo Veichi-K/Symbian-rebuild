@@ -75,3 +75,9 @@ Build on the [combined session](devlog/2026-12-26-image-and-document-session.md)
 Check that the browser and reader agree on file support. Measure pending reads during a return or exit before making responsiveness claims.
 
 下一步核对浏览器与阅读器的支持范围，并测量请求尚未完成时返回和退出的实际行为。
+
+## 2026-12-27 · Turning a page / 正文翻页
+
+After the [single-page study](devlog/2026-12-27-document-layout.md), check a short four-line document across two pages. Verify that returning to the first page preserves the file selection without a second read. Track longer transfers separately.
+
+单页正文通过后，先用四行短文验证两页往返，核对回到首页时保留文件选择且没有重复读取。较长文本传输单独跟踪。

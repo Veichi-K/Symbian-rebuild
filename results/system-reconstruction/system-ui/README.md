@@ -85,3 +85,7 @@ The browser kept the selected name after an image error, a successful decode and
 ## 2026-12-26 · Document selection / 文档选择
 
 [Read-only measurements / 只读实测](selection-2026-12-26.tsv) · [Method and limits / 方法与边界](../../../docs/devlog/2026-12-26-document-selection.md)
+
+## 2026-12-27 · Browser and reader / 浏览器与阅读器
+
+[Measurements / 实测表](reading-2026-12-27.tsv) · [Method and limits / 方法与边界](../../../docs/devlog/2026-12-27-document-layout.md)

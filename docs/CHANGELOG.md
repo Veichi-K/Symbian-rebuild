@@ -95,3 +95,9 @@ Historical dates in development records identify the underlying research, not th
 [Five completed runs](devlog/2026-12-26-document-selection.md) include image recovery, two combined builds and a two-page document list that marks unavailable entries.
 
 五次完成的只读实测覆盖图片报错后恢复、两个版本的图文联测和跨页文档选择。
+
+## 2026-12-27 · Document layout / 正文排版
+
+[Two guest sessions and a host study](devlog/2026-12-27-document-layout.md) cover support hints, single-page text and reading position after resizing.
+
+新增两次客体会话和一项宿主研究，覆盖文件支持提示、单页正文与尺寸切换后的阅读位置。

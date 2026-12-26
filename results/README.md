@@ -12,6 +12,7 @@ This directory is the module-based catalogue for reviewed results. It mirrors th
 | [Graphics and window system](system-reconstruction/graphics-windowing/) | Published measurements and one independent historical source file; guest packages pending |
 | [Kernel and foundation-library source](source-reimplementation/kernel-foundation/) | Published measurements; artifact release pending |
 | [Storage and service source](source-reimplementation/storage-services/) | Published measurements; artifact release pending |
+| [Host tools](source-reimplementation/host-tools/) | Text layout and reading position measurements |
 | [Devices and communication](system-reconstruction/device-communication/) | Reviewed measurements and input identities |
 | [System UI and applications](system-reconstruction/system-ui/) | Reviewed measurements and input identities |
 | [Independent E32 tooling](independent-tools/e32-tooling/) | Released checker and synthetic tests (linked) |
@@ -101,3 +102,7 @@ Two tables cover four read-only runs and six distinct programs. [Method and limi
 ## 2026-12-26 · Selection across pages
 
 [Image sessions and combined baseline](system-reconstruction/graphics-windowing/selection-2026-12-26.tsv) · [Reader sessions](system-reconstruction/system-ui/selection-2026-12-26.tsv) · [Method and limits](../docs/devlog/2026-12-26-document-selection.md)
+
+## 2026-12-27 · Document selection and reading position
+
+[Guest selection](system-reconstruction/system-ui/reading-2026-12-27.tsv) · [Host reflow](source-reimplementation/host-tools/reading-2026-12-27.tsv) · [Method and limits](../docs/devlog/2026-12-27-document-layout.md)

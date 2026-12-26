@@ -12,6 +12,7 @@
 | [图形与窗口系统](system-reconstruction/graphics-windowing/) | 已公开测量记录及一份独立历史源码；新来宾成果包待发布 |
 | [内核与底层库源码](source-reimplementation/kernel-foundation/) | 已公开测量记录；成果文件待按许可发布 |
 | [存储与服务源码](source-reimplementation/storage-services/) | 已公开测量记录；成果文件待按许可发布 |
+| [宿主工具](source-reimplementation/host-tools/) | 正文重排与阅读位置测量 |
 | [设备驱动与通信](system-reconstruction/device-communication/) | 已核实测数据与输入摘要 |
 | [系统界面与应用](system-reconstruction/system-ui/) | 已核实测数据与输入摘要 |
 | [独立 E32 工具](independent-tools/e32-tooling/) | 已公开验证器及合成测试（链接） |
@@ -101,3 +102,7 @@
 ## 2026-12-26 · 跨页选择与连续读取
 
 [图像与基线联测](system-reconstruction/graphics-windowing/selection-2026-12-26.tsv) · [文档与联测](system-reconstruction/system-ui/selection-2026-12-26.tsv) · [测试方法与边界](../docs/devlog/2026-12-26-document-selection.md)
+
+## 2026-12-27 · 文档选读与阅读位置
+
+[客体选读](system-reconstruction/system-ui/reading-2026-12-27.tsv) · [宿主重排](source-reimplementation/host-tools/reading-2026-12-27.tsv) · [方法与限制](../docs/devlog/2026-12-27-document-layout.md)

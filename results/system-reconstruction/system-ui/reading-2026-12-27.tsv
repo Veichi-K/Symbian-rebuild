@@ -1,0 +1,3 @@
+scenario	touches	block_reads	bytes_read	block_writes	flushes	emulator_exit	unsupported_taps	reader_launches	documents	utf16_units	response_frames
+browser-selection	17	85	1335296	0	0	0	2	1	3	69	6
+integrated-layout	17	86	1340416	0	0	0	2	1	3	69	6

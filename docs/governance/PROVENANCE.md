@@ -100,3 +100,9 @@ The [study](../devlog/2026-12-26-image-and-document-session.md) and [two tables]
 The [report](../devlog/2026-12-26-document-selection.md) summarizes measurements from generated fixtures on the [existing platform](../upstream/UPSTREAMS.lock.tsv). The tables contain counts and observations only. No source, binaries, fonts, firmware or raw traces are included in this update. [License terms](../../LICENSE.md) remain unchanged.
 
 本次新增自造样本的脱敏统计及观测说明。底层平台沿用既有来源和许可，未新增授权。
+
+### 2026-12-27 · Reading position / 阅读位置
+
+The [research note](../devlog/2026-12-27-document-layout.md) and two tables contain project observations only. The guest reader is a project adaptation on the [NeoSymbian platform](../upstream/UPSTREAMS.lock.tsv). The host reflow logic was written independently. The display experiments depend on existing glyphs and platform frameworks. This update includes no code, SDK, binaries, fonts, images or raw logs. [Existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
+
+本次发布限项目自有测量与说明。客体应用沿用既有平台，宿主重排逻辑独立编写，显示实验依赖既有字形及系统框架。保留原有许可，未新增许可指定。
