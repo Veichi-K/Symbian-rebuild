@@ -1,0 +1,5 @@
+case	utf8_bytes	utf16_units	rows	pages	columns	rows_per_page	path
+short	23	23	4	2	44	3	direct_read
+long	91	91	5	2	44	3	direct_read
+multilingual	21	10	3	1	44	3	direct_read_fallback_glyphs
+empty	0	0	1	1	44	3	direct_read_empty_line

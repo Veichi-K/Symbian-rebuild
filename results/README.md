@@ -110,3 +110,7 @@ Two tables cover four read-only runs and six distinct programs. [Method and limi
 ## 2026-12-27 · Page turns and returns
 
 [Guest sessions](system-reconstruction/system-ui/page-turns-2026-12-27.tsv) · [Host comparison](source-reimplementation/host-tools/page-turns-2026-12-27.tsv) · [Method and limits](../docs/devlog/2026-12-27-page-turns.md)
+
+## 2026-12-28 · Direct reads and capture geometry
+
+[Guest reader](system-reconstruction/system-ui/local-reader-2026-12-28.tsv) · [Offscreen host](source-reimplementation/host-tools/local-reader-2026-12-28.tsv) · [Method and limitations](../docs/devlog/2026-12-28-local-reader.md)

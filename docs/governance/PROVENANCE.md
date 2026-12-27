@@ -112,3 +112,9 @@ The [research note](../devlog/2026-12-27-document-layout.md) and two tables cont
 The [study](../devlog/2026-12-27-page-turns.md) and its two tables report observations on generated samples. The guest programs use the [NeoSymbian platform](../upstream/UPSTREAMS.lock.tsv). The project wrote the text layout and host navigation logic. The display depends on existing glyphs and Apple frameworks. Publication covers the research note and aggregate measurements only. [License register](../../LICENSES/LICENSE-GRANTS.md)
 
 本次只发布项目研究说明和自造样例的测量统计。客体使用既有平台，正文排版与宿主导航由项目编写。上游实现、字形、平台组件和测试介质均保留原有权属。
+
+## 2026-12-28 · Local reader / 独立正文阅读器
+
+The [research note](../devlog/2026-12-28-local-reader.md) and its two tables summarize project measurements of generated text. The independent reader uses the [NeoSymbian platform](../upstream/UPSTREAMS.lock.tsv), existing Symbian interfaces and a legacy font. Host measurements depend on Apple frameworks. This entry covers the original account and aggregate data only. [License register](../../LICENSES/LICENSE-GRANTS.md)
+
+本次公开项目自行撰写的研究说明和统计。独立阅读器使用既有平台、系统接口和字形。上游代码、字体、平台组件、测试介质和原始图像均保留各自权属。

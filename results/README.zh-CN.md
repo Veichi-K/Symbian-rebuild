@@ -110,3 +110,7 @@
 ## 2026-12-27 · 正文翻页与列表回位
 
 [客体会话](system-reconstruction/system-ui/page-turns-2026-12-27.tsv) · [宿主对照](source-reimplementation/host-tools/page-turns-2026-12-27.tsv) · [方法与范围](../docs/devlog/2026-12-27-page-turns.md)
+
+## 2026-12-28 · 直接读取与截图尺寸
+
+[客体阅读器](system-reconstruction/system-ui/local-reader-2026-12-28.tsv) · [离屏宿主](source-reimplementation/host-tools/local-reader-2026-12-28.tsv) · [方法与限制](../docs/devlog/2026-12-28-local-reader.md)

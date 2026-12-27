@@ -1,0 +1,3 @@
+platform	mode	paired_states	cg_buffers	png_round_trips	padded_conversions	live_window
+macOS_arm64	ordinary	15	49	2	12	untested
+macOS_arm64	ASan_UBSan	15	49	2	12	untested

@@ -87,3 +87,9 @@ After the [single-page study](devlog/2026-12-27-document-layout.md), check a sho
 The [four-line study](devlog/2026-12-27-page-turns.md) now covers the first page, the last page and the return. Next, follow one longer document through the existing service, from read completion to publication. Keep the selected file and page visible after returning from the viewer.
 
 四行短文已完成首页、末页和返回。下一步沿现有服务跟踪较长文档从读取完成到正文发布的过程，核对查看器返回后列表页与选中项。
+
+## 2026-12-28 · Two open questions / 两项待查问题
+
+Compare the requested display width, framebuffer row pitch and captured row length. Trace the same long document through the original service and verify the received bytes before checking the first page. [Current measurements](devlog/2026-12-28-local-reader.md)
+
+先核对显示宽度、帧缓冲步幅与截图每行长度。另沿原服务跟踪同一份长文，待接收字节与源文件转换结果吻合后再核对首页。

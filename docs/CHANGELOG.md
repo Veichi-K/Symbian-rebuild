@@ -107,3 +107,9 @@ Historical dates in development records identify the underlying research, not th
 [Guest and host measurements](devlog/2026-12-27-page-turns.md) cover a two-page document, two rounds of opening images and text, and a separate five-file layout study.
 
 新增短文两页往返、两轮图文切换与独立五文件排版对照。
+
+## 2026-12-28 · Local text reader / 独立正文阅读器
+
+[Four generated files](devlog/2026-12-28-local-reader.md) cover direct reads, conversion, page turns and return to the list. The note records a mismatch between capture dimensions and payload length.
+
+四份自造文件覆盖直接读取、转码、翻页与返回列表。测量说明单列了截图尺寸与载荷长度的差异。

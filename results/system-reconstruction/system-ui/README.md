@@ -93,3 +93,11 @@ The browser kept the selected name after an image error, a successful decode and
 ## 2026-12-27 · Page turns and file selection / 正文翻页与列表回位
 
 [Measurements / 测量表](page-turns-2026-12-27.tsv) · [Study and limitations / 研究说明](../../../docs/devlog/2026-12-27-page-turns.md)
+
+## 2026-12-28 · Direct file reading / 直接读取文件
+
+A standalone app opened four documents and turned pages without increasing its read counter. Capture geometry remains unresolved.
+
+独立应用打开四份文档，翻页期间应用读取计数保持不变。截图尺寸差异仍待定位。
+
+[Measurements / 测量表](local-reader-2026-12-28.tsv) · [Method / 方法](../../../docs/devlog/2026-12-28-local-reader.md)

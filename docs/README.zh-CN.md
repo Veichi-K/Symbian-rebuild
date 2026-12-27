@@ -18,6 +18,7 @@ Symbian系统、Nokia手机给我们留下了那个时代不可磨灭的记忆�
 
 在 QEMU 中，ARM64 内核运行 ARM32 E32 应用。一次只读会话中，文件浏览器在图像损坏报错后继续显示另一幅图并打开文档，三次返回均保留原选中项。此前已验证模拟器正常退出后可读回配置。客体有序关机、断电恢复、完整桌面和现代硬件支持仍待验证。
 
+- [独立应用如何读取较长文档](devlog/2026-12-28-local-reader.md) · [客体测量](../results/system-reconstruction/system-ui/local-reader-2026-12-28.tsv)
 - [短文翻页与图文列表回位](devlog/2026-12-27-page-turns.md) · [客体与宿主实测](../results/README.zh-CN.md)
 - [浏览器与阅读器如何处理三份短文](devlog/2026-12-27-document-layout.md) · [客体与宿主测量](../results/README.zh-CN.md)
 - [文档列表如何提示不支持的文件](devlog/2026-12-26-document-selection.md) · [五次只读实测](../results/README.zh-CN.md)
