@@ -1,0 +1,5 @@
+study	completed_viewer_returns	text_records	body_pixel_samples	read_ops	read_bytes	write_ops	flush_ops	shell_status	scope
+short-reading	1	NA	728	86	1340416	0	0	NA	one_reader_three_files
+alternating	4	NA	1068	106	1503232	0	0	NA	two_image_and_two_document_sessions
+file-layout-first	NA	78	NA	70	1073152	0	0	unobserved	output_only
+file-layout-second	NA	78	NA	70	1073152	0	0	0	no_direct_kernel_exit_tuple

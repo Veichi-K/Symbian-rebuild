@@ -81,3 +81,9 @@ Check that the browser and reader agree on file support. Measure pending reads d
 After the [single-page study](devlog/2026-12-27-document-layout.md), check a short four-line document across two pages. Verify that returning to the first page preserves the file selection without a second read. Track longer transfers separately.
 
 单页正文通过后，先用四行短文验证两页往返，核对回到首页时保留文件选择且没有重复读取。较长文本传输单独跟踪。
+
+## 2026-12-27 · After the first page turn / 翻页之后
+
+The [four-line study](devlog/2026-12-27-page-turns.md) now covers the first page, the last page and the return. Next, follow one longer document through the existing service, from read completion to publication. Keep the selected file and page visible after returning from the viewer.
+
+四行短文已完成首页、末页和返回。下一步沿现有服务跟踪较长文档从读取完成到正文发布的过程，核对查看器返回后列表页与选中项。

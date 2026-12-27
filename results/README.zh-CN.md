@@ -106,3 +106,7 @@
 ## 2026-12-27 · 文档选读与阅读位置
 
 [客体选读](system-reconstruction/system-ui/reading-2026-12-27.tsv) · [宿主重排](source-reimplementation/host-tools/reading-2026-12-27.tsv) · [方法与限制](../docs/devlog/2026-12-27-document-layout.md)
+
+## 2026-12-27 · 正文翻页与列表回位
+
+[客体会话](system-reconstruction/system-ui/page-turns-2026-12-27.tsv) · [宿主对照](source-reimplementation/host-tools/page-turns-2026-12-27.tsv) · [方法与范围](../docs/devlog/2026-12-27-page-turns.md)

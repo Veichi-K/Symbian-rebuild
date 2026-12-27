@@ -89,3 +89,7 @@ The browser kept the selected name after an image error, a successful decode and
 ## 2026-12-27 · Browser and reader / 浏览器与阅读器
 
 [Measurements / 实测表](reading-2026-12-27.tsv) · [Method and limits / 方法与边界](../../../docs/devlog/2026-12-27-document-layout.md)
+
+## 2026-12-27 · Page turns and file selection / 正文翻页与列表回位
+
+[Measurements / 测量表](page-turns-2026-12-27.tsv) · [Study and limitations / 研究说明](../../../docs/devlog/2026-12-27-page-turns.md)

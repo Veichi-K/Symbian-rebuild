@@ -9,3 +9,7 @@ Four generated texts were laid out at three canvas sizes. Each row covers the sa
 四份自造文本分别在三种画布尺寸下重排。两行数据对应不同宿主上的同一组样例，Linux 数据来自手工构建。
 
 [Measurements / 实测表](reading-2026-12-27.tsv) · [Method and limits / 方法与边界](../../../docs/devlog/2026-12-27-document-layout.md)
+
+## 2026-12-27 · File layout and offscreen navigation / 文件排版与离屏导航
+
+[Measurements / 测量表](page-turns-2026-12-27.tsv) · [Study and limitations / 研究说明](../../../docs/devlog/2026-12-27-page-turns.md)

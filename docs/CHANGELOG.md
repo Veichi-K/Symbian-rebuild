@@ -101,3 +101,9 @@ Historical dates in development records identify the underlying research, not th
 [Two guest sessions and a host study](devlog/2026-12-27-document-layout.md) cover support hints, single-page text and reading position after resizing.
 
 新增两次客体会话和一项宿主研究，覆盖文件支持提示、单页正文与尺寸切换后的阅读位置。
+
+## 2026-12-27 · Page turns and file selection / 正文翻页与列表回位
+
+[Guest and host measurements](devlog/2026-12-27-page-turns.md) cover a two-page document, two rounds of opening images and text, and a separate five-file layout study.
+
+新增短文两页往返、两轮图文切换与独立五文件排版对照。

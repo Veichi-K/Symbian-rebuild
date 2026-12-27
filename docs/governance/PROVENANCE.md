@@ -106,3 +106,9 @@ The [report](../devlog/2026-12-26-document-selection.md) summarizes measurements
 The [research note](../devlog/2026-12-27-document-layout.md) and two tables contain project observations only. The guest reader is a project adaptation on the [NeoSymbian platform](../upstream/UPSTREAMS.lock.tsv). The host reflow logic was written independently. The display experiments depend on existing glyphs and platform frameworks. This update includes no code, SDK, binaries, fonts, images or raw logs. [Existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
 
 本次发布限项目自有测量与说明。客体应用沿用既有平台，宿主重排逻辑独立编写，显示实验依赖既有字形及系统框架。保留原有许可，未新增许可指定。
+
+### 2026-12-27 · Two-page reading / 双页阅读
+
+The [study](../devlog/2026-12-27-page-turns.md) and its two tables report observations on generated samples. The guest programs use the [NeoSymbian platform](../upstream/UPSTREAMS.lock.tsv). The project wrote the text layout and host navigation logic. The display depends on existing glyphs and Apple frameworks. Publication covers the research note and aggregate measurements only. [License register](../../LICENSES/LICENSE-GRANTS.md)
+
+本次只发布项目研究说明和自造样例的测量统计。客体使用既有平台，正文排版与宿主导航由项目编写。上游实现、字形、平台组件和测试介质均保留原有权属。

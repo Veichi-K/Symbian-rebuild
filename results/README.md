@@ -106,3 +106,7 @@ Two tables cover four read-only runs and six distinct programs. [Method and limi
 ## 2026-12-27 · Document selection and reading position
 
 [Guest selection](system-reconstruction/system-ui/reading-2026-12-27.tsv) · [Host reflow](source-reimplementation/host-tools/reading-2026-12-27.tsv) · [Method and limits](../docs/devlog/2026-12-27-document-layout.md)
+
+## 2026-12-27 · Page turns and returns
+
+[Guest sessions](system-reconstruction/system-ui/page-turns-2026-12-27.tsv) · [Host comparison](source-reimplementation/host-tools/page-turns-2026-12-27.tsv) · [Method and limits](../docs/devlog/2026-12-27-page-turns.md)

@@ -1,0 +1,6 @@
+platform	measurement	matched	total	scope
+macOS-arm64	file-layout-records	78	78	C++_ordinary_and_instrumented_same_cases
+Linux-arm64	file-layout-records	78	78	archived_Rust_and_C++_output
+Linux-arm64	line-page-move-records	33	33	four_file_subset_C11_and_Rust
+macOS-arm64	navigation-before-and-after-draw	20	20	revised_offscreen_controller
+macOS-arm64	offscreen-frames	19	19	revised_offscreen_controller
