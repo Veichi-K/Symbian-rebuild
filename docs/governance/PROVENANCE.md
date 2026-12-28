@@ -118,3 +118,11 @@ The [study](../devlog/2026-12-27-page-turns.md) and its two tables report observ
 The [research note](../devlog/2026-12-28-local-reader.md) and its two tables summarize project measurements of generated text. The independent reader uses the [NeoSymbian platform](../upstream/UPSTREAMS.lock.tsv), existing Symbian interfaces and a legacy font. Host measurements depend on Apple frameworks. This entry covers the original account and aggregate data only. [License register](../../LICENSES/LICENSE-GRANTS.md)
 
 本次公开项目自行撰写的研究说明和统计。独立阅读器使用既有平台、系统接口和字形。上游代码、字体、平台组件、测试介质和原始图像均保留各自权属。
+
+## Reader navigation
+
+2026-12-28 · [Measurements / 测量记录](../CHANGELOG.md#reader-and-menu-measurements)
+
+The guest results describe project adaptations on [NeoSymbian](../upstream/UPSTREAMS.lock.tsv) using existing Symbian interfaces and emulator facilities. The portable menu and row writer were developed independently for the project. This update publishes the contributors’ own account and aggregate measurements within the [existing text grant](../../LICENSES/LICENSE-GRANTS.md). The code, UI assets, captures, fonts, firmware and test media are excluded.
+
+客体测量涉及基于 NeoSymbian 的项目适配、既有 Symbian 接口和模拟器。宿主菜单和逐行写出组件由项目独立开发。本次仅在既有文字授权范围内公开项目自行撰写的说明和统计，保留原署名与许可。

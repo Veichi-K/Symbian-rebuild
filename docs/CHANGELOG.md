@@ -113,3 +113,26 @@ Historical dates in development records identify the underlying research, not th
 [Four generated files](devlog/2026-12-28-local-reader.md) cover direct reads, conversion, page turns and return to the list. The note records a mismatch between capture dimensions and payload length.
 
 四份自造文件覆盖直接读取、转码、翻页与返回列表。测量说明单列了截图尺寸与载荷长度的差异。
+
+## Reader and menu measurements
+
+2026-12-28 · 双页目录、阅读位置与键盘导航
+
+A standalone ARM32 reader listed seven generated text files on two pages. Four selections produced four reads in the application. Returning from a document restored the list page. In a separate launcher session, ten keystrokes and two taps opened two existing applications and returned to the menu. The new reader entry still shows a preview.
+
+独立 ARM32 阅读器将七份自造文本分成两页。四次选文对应四次应用读取，退出正文后回到原列表页。另一轮启动器测试通过十次按键和两次触控打开两个既有应用，并分别返回目录。新增阅读器入口仍停留在预览。
+
+| Observation / 观察项 | Result / 结果 |
+|---|---|
+| Read-only emulator sessions / 只读模拟器会话 | 9 runs · 699 block reads · 11,022,336 bytes · 0 block writes |
+| Standalone reader / 独立阅读器 | 91 bytes on 2 pages · 71 bytes on 4 pages, separate fixtures |
+| File service / 文件服务 | 23 UTF-8 bytes → 23 UTF-16 units → 46 bytes delivered |
+| Captured rows / 截图行 | 79 P6 files · 539 × 1079 · 1,617 active bytes in 1,620 bytes per row |
+| Sampled body and menu pixels / 正文与菜单抽查像素 | 388,193 of 608,896 at 1,617 bytes per row · 608,896 at 1,620 |
+| Host menu library / 宿主菜单库 | 3 C functions · 6 relocated files · 16 checks per consumer path |
+
+The earlier service transfer of the 91-byte file remains unresolved. The standalone reader accessed files directly. Capture comparisons cover selected regions. A host exporter wrote the active bytes of each row correctly in memory. The emulator exporter and full display still need verification. On an ARM64 Mac a relocated static library passed both default and named-component lookup. Visible desktop windows and mobile hardware remain untested.
+
+原服务传送 91 字节长文的问题仍未解决。独立阅读器走直接读文件路径。截图仅核对选定区域，宿主导出工具已在内存中逐行写出有效字节，模拟器导出器及整屏显示仍待验证。ARM64 Mac 上移位后的静态库通过默认查找和指定组件查找。可见桌面窗口和移动硬件尚未测试。
+
+[Provenance / 来源](governance/PROVENANCE.md#reader-navigation) · [Next steps / 下一步](ROADMAP.md#return-to-the-same-page)

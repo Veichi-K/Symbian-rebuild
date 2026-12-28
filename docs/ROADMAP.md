@@ -93,3 +93,9 @@ The [four-line study](devlog/2026-12-27-page-turns.md) now covers the first page
 Compare the requested display width, framebuffer row pitch and captured row length. Trace the same long document through the original service and verify the received bytes before checking the first page. [Current measurements](devlog/2026-12-28-local-reader.md)
 
 先核对显示宽度、帧缓冲步幅与截图每行长度。另沿原服务跟踪同一份长文，待接收字节与源文件转换结果吻合后再核对首页。
+
+## Return to the same page
+
+Connect the portable menu to a reader in an offscreen host application. Record the selected document, list page and text position before opening another view. Check the same values after returning and resizing. Separately, compare the output of the longer service request with its converted input before testing display. [Current evidence](CHANGELOG.md#reader-and-menu-measurements)
+
+先在离屏宿主应用里接通菜单与阅读器，记录选中文档、列表页和正文位置，核对切换视图、返回和改变尺寸后的状态。原服务长文路径另按请求核对转码结果与接收内容，交付一致后再验画面。
