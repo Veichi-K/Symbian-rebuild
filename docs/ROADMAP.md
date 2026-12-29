@@ -105,3 +105,9 @@ Connect the portable menu to a reader in an offscreen host application. Record t
 The next guest milestone is a complete normal delivery of the longer text, including receipt, a readable page, return to the list and a clean exit. On the host, the next step is to verify the visible selection and focus as the reader returns to the list. Keep platform checks separate.
 
 下一步分别验证客体长文的正常交付、可读正文、列表回程与退出，以及宿主可见窗口返回列表时的选中项和焦点。各平台按实际构建与运行情况单列。
+
+## Reopening a saved page
+
+Use the same document identifier and UTF-16 position to compare a list selection, a reopened page and its exported pixels. Next, check an independent Linux build through the installed CMake packages. Track visible-window tests and guest document delivery separately.
+
+用同一文档标识和 UTF-16 位置核对列表选择、再次打开的页面和导出图像。下一步在 Linux 上通过安装后的 CMake 包独立构建。可见窗口交互与客体长文交付分别验收。

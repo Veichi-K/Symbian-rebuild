@@ -149,3 +149,18 @@ The earlier service transfer of the 91-byte file remains unresolved. The standal
 The Mac test opened the converted fixtures locally. After a round trip through the file list and Home, it recovered the selected file and the reading position. The hidden window test compared 28 RGB frames with reference bytes across 14 distinct pages. It exercised button actions programmatically. Visible interaction and other desktop or mobile platforms remain untested.
 
 两份自造文件在不同画布上分页数不同。Mac 直接读取已转换的样例，经文件列表返回首页后，可恢复所选文件及阅读页。隐藏窗口用程序调用按钮，逐字核对 14 个不同页面的 28 帧 RGB。客体长文仍缺交付和正常退出证据。可见窗口与真实键鼠操作待测。
+
+## Portable page export
+
+2026-12-29 · Can a reader save the same page after its installation and document folders move? We moved a Mac ARM64 command-line reader, reversed the order of the document mappings and compared its output with saved results from an earlier Linux ARM64 run.
+
+| Measurement / 测量 | Result / 结果 |
+| --- | --- |
+| Existing reading sequence / 原有阅读流程 | 164 actions, 84 RGB frames / 164 次操作，84 帧 |
+| Sequence with page export / 含导出的流程 | 200 actions, 60 files / 200 次操作，60 个文件 |
+| Complete P6 files compared / 整文件逐字节比较 | 60 of 60 matched across seven reference pages / 七个参考页，60 份全部一致 |
+| No file written / 未写入 | 16 attempts on the list and 8 requests for existing names / 列表页 16 次，同名文件 8 次 |
+
+Each 152 × 160 page has 72,960 RGB bytes. The comparison included the P6 header. For example, after returning from page two of the long sample and reopening it, the reader restored the UTF-16 offset of 12. The Mac package also passed independent C and C++ consumer tests after relocation. The archived Linux build used a manual compiler invocation. Linux CMake installation, visible windows and physical input remain untested.
+
+将 Mac ARM64 命令行阅读器与样例目录搬迁，反转配置顺序，仍能回到长文第二页，起点为第 12 个 UTF-16 单元偏移。每帧含 72,960 字节 RGB，比较覆盖 P6 文件头和全部像素。这次复用了 Linux ARM64 手工构建的历史输出。Mac 端独立 C 与 C++ 调用已验证，Linux 的 CMake 安装、可见窗口与真实输入仍待测。客体长文交付状态未变。

@@ -132,3 +132,9 @@ The guest results describe project adaptations on [NeoSymbian](../upstream/UPSTR
 The [reading comparison](../CHANGELOG.md#host-reading-and-delivery) reports measurements on project-created text. The guest observations use the existing NeoSymbian-derived research environment. The separate host session and navigation work uses local macOS frameworks. This update adds project-authored text under the existing documentation grant. It distributes no application binaries, platform assets or guest sources.
 
 [阅读对照](../CHANGELOG.md#host-reading-and-delivery)使用项目自造文本。客体观察依托既有 NeoSymbian 衍生研究环境，独立宿主会话与导航使用本机 macOS 框架。本次仅增补既有文档授权下的原创说明，未分发应用二进制、平台资源或客体源码。
+
+## Page export measurements
+
+The [page comparisons](../CHANGELOG.md#portable-page-export) use synthetic documents and an independent host reader. The Linux values come from saved output. The separate NeoSymbian-derived guest path supplies no pixels for this comparison. This entry covers the written observations only.
+
+[页面比较](../CHANGELOG.md#portable-page-export)采用自造文本与独立宿主阅读器。Linux 数据来自保存的输出。NeoSymbian 衍生客体的交付结果单列，未用作像素依据。本次公开内容限测量说明。
