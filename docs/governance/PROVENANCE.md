@@ -126,3 +126,9 @@ The [research note](../devlog/2026-12-28-local-reader.md) and its two tables sum
 The guest results describe project adaptations on [NeoSymbian](../upstream/UPSTREAMS.lock.tsv) using existing Symbian interfaces and emulator facilities. The portable menu and row writer were developed independently for the project. This update publishes the contributors’ own account and aggregate measurements within the [existing text grant](../../LICENSES/LICENSE-GRANTS.md). The code, UI assets, captures, fonts, firmware and test media are excluded.
 
 客体测量涉及基于 NeoSymbian 的项目适配、既有 Symbian 接口和模拟器。宿主菜单和逐行写出组件由项目独立开发。本次仅在既有文字授权范围内公开项目自行撰写的说明和统计，保留原署名与许可。
+
+## Reading measurements
+
+The [reading comparison](../CHANGELOG.md#host-reading-and-delivery) reports measurements on project-created text. The guest observations use the existing NeoSymbian-derived research environment. The separate host session and navigation work uses local macOS frameworks. This update adds project-authored text under the existing documentation grant. It distributes no application binaries, platform assets or guest sources.
+
+[阅读对照](../CHANGELOG.md#host-reading-and-delivery)使用项目自造文本。客体观察依托既有 NeoSymbian 衍生研究环境，独立宿主会话与导航使用本机 macOS 框架。本次仅增补既有文档授权下的原创说明，未分发应用二进制、平台资源或客体源码。

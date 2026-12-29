@@ -99,3 +99,9 @@ Compare the requested display width, framebuffer row pitch and captured row leng
 Connect the portable menu to a reader in an offscreen host application. Record the selected document, list page and text position before opening another view. Check the same values after returning and resizing. Separately, compare the output of the longer service request with its converted input before testing display. [Current evidence](CHANGELOG.md#reader-and-menu-measurements)
 
 先在离屏宿主应用里接通菜单与阅读器，记录选中文档、列表页和正文位置，核对切换视图、返回和改变尺寸后的状态。原服务长文路径另按请求核对转码结果与接收内容，交付一致后再验画面。
+
+## Reading across views
+
+The next guest milestone is a complete normal delivery of the longer text, including receipt, a readable page, return to the list and a clean exit. On the host, the next step is to verify the visible selection and focus as the reader returns to the list. Keep platform checks separate.
+
+下一步分别验证客体长文的正常交付、可读正文、列表回程与退出，以及宿主可见窗口返回列表时的选中项和焦点。各平台按实际构建与运行情况单列。

@@ -136,3 +136,16 @@ The earlier service transfer of the 91-byte file remains unresolved. The standal
 原服务传送 91 字节长文的问题仍未解决。独立阅读器走直接读文件路径。截图仅核对选定区域，宿主导出工具已在内存中逐行写出有效字节，模拟器导出器及整屏显示仍待验证。ARM64 Mac 上移位后的静态库通过默认查找和指定组件查找。可见桌面窗口和移动硬件尚未测试。
 
 [Provenance / 来源](governance/PROVENANCE.md#reader-navigation) · [Next steps / 下一步](ROADMAP.md#return-to-the-same-page)
+
+## Host reading and delivery
+
+2026-12-29 · Two synthetic UTF-8 texts followed the same conversion rule. The read-only guest file service and the independent Mac reader took different paths.
+
+| Sample / 样例 | UTF-16LE | Guest file service / 客体文件服务 | Mac host / 宿主 · 152 × 160 |
+| --- | ---: | --- | --- |
+| 23 bytes | 46 bytes | Delivery confirmed, both pages visited / 已交付并浏览两页 | 4 pages / 页 |
+| 91 bytes | 182 bytes | Read and converted, zero body frames returned / 已读并转码，返回正文帧为零 | 10 pages / 页 |
+
+The Mac test opened the converted fixtures locally. After a round trip through the file list and Home, it recovered the selected file and the reading position. The hidden window test compared 28 RGB frames with reference bytes across 14 distinct pages. It exercised button actions programmatically. Visible interaction and other desktop or mobile platforms remain untested.
+
+两份自造文件在不同画布上分页数不同。Mac 直接读取已转换的样例，经文件列表返回首页后，可恢复所选文件及阅读页。隐藏窗口用程序调用按钮，逐字核对 14 个不同页面的 28 帧 RGB。客体长文仍缺交付和正常退出证据。可见窗口与真实键鼠操作待测。
