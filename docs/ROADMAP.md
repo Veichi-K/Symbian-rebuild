@@ -111,3 +111,9 @@ The next guest milestone is a complete normal delivery of the longer text, inclu
 Use the same document identifier and UTF-16 position to compare a list selection, a reopened page and its exported pixels. Next, check an independent Linux build through the installed CMake packages. Track visible-window tests and guest document delivery separately.
 
 用同一文档标识和 UTF-16 位置核对列表选择、再次打开的页面和导出图像。下一步在 Linux 上通过安装后的 CMake 包独立构建。可见窗口交互与客体长文交付分别验收。
+
+## Continue reading across sessions
+
+A bookmark currently lasts for one session. The next useful test is reopening an unchanged synthetic document in a new session and confirming its identifier, page and UTF-16 offset. Keep that test separate from layout changes, visible keyboard navigation and installation on another operating system.
+
+当前书签只在会话内保留。下一步先验证重新建立会话后，未变更的自造文档能否恢复标识、页码与 UTF-16 位置。重排后的定位、前台键盘交互和其他操作系统的安装另行验收。

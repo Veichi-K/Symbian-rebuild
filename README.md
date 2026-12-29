@@ -18,6 +18,7 @@ Our work combines independent research and upstream open-source development to m
 
 In QEMU, an ARM64 kernel runs ARM32 E32 applications. In one read-only session the browser recovered from a damaged image, displayed another image and opened a document. Each return restored the selected file. Earlier tests showed a setting surviving normal emulator exit. Clean shutdown, power-loss recovery, a full desktop and modern hardware support remain open.
 
+- [Two readers, one document](docs/CHANGELOG.md#independent-reading-positions) · [同一文档的两个阅读位置](docs/CHANGELOG.md#independent-reading-positions)
 - [Comparing exported pages on Mac and Linux](docs/CHANGELOG.md#portable-page-export) · [核对 Mac 与 Linux 的页面导出](docs/CHANGELOG.md#portable-page-export)
 - [Reading two documents on a Mac host](docs/CHANGELOG.md#host-reading-and-delivery) · [两份文档的宿主阅读与客体交付](docs/CHANGELOG.md#host-reading-and-delivery)
 - [Seven files across two pages and a keyboard-driven application menu](docs/CHANGELOG.md#reader-and-menu-measurements) · [双页文档列表与键盘导航实测](docs/CHANGELOG.md#reader-and-menu-measurements)

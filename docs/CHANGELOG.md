@@ -164,3 +164,16 @@ The Mac test opened the converted fixtures locally. After a round trip through t
 Each 152 × 160 page has 72,960 RGB bytes. The comparison included the P6 header. For example, after returning from page two of the long sample and reopening it, the reader restored the UTF-16 offset of 12. The Mac package also passed independent C and C++ consumer tests after relocation. The archived Linux build used a manual compiler invocation. Linux CMake installation, visible windows and physical input remain untested.
 
 将 Mac ARM64 命令行阅读器与样例目录搬迁，反转配置顺序，仍能回到长文第二页，起点为第 12 个 UTF-16 单元偏移。每帧含 72,960 字节 RGB，比较覆盖 P6 文件头和全部像素。这次复用了 Linux ARM64 手工构建的历史输出。Mac 端独立 C 与 C++ 调用已验证，Linux 的 CMake 安装、可见窗口与真实输入仍待测。客体长文交付状态未变。
+
+## Independent reading positions
+
+2026-12-30 · Two independent sessions opened the same synthetic document on an ARM64 Mac. One reader turned to page two, switched list pages and reopened the document. The other stayed on page one. Closing the first session left the second reader on its original page.
+
+| Check / 检查 | First session / 会话一 | Second session / 会话二 |
+| --- | ---: | ---: |
+| Page / 当前页 | 2 of 10 | 1 of 10 |
+| UTF-16 offset / 起始偏移 | 12 | 0 |
+
+The command-line and in-memory Mac views agreed on 136 bookmark observations across eight runs. A separate hidden-window check used programmatic button actions. All 96 comparisons after switching from original size to fit and back reproduced the same bitmap at the chosen render scale. These checks cover in-memory state. Reopening a new session starts a fresh reading history.
+
+在 ARM64 Mac 上，两个会话打开同一份自造长文。第一个会话跨列表页返回后仍停在正文第二页，关闭它也没有改变另一个会话的阅读位置。八组运行中，命令行与 Mac 离屏界面的 136 条书签观察一致。独立的离屏图像测试在三种指定比例下由原图切到适配再恢复，96 次位图对照全部一致。隐藏窗口仅通过程序调用控件。实体键盘、可见窗口、跨进程保存和客体长文交付仍待验证。

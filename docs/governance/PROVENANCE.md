@@ -138,3 +138,9 @@ The [reading comparison](../CHANGELOG.md#host-reading-and-delivery) reports meas
 The [page comparisons](../CHANGELOG.md#portable-page-export) use synthetic documents and an independent host reader. The Linux values come from saved output. The separate NeoSymbian-derived guest path supplies no pixels for this comparison. This entry covers the written observations only.
 
 [页面比较](../CHANGELOG.md#portable-page-export)采用自造文本与独立宿主阅读器。Linux 数据来自保存的输出。NeoSymbian 衍生客体的交付结果单列，未用作像素依据。本次公开内容限测量说明。
+
+## Reading positions and image restoration
+
+The [reading-position observations](../CHANGELOG.md#independent-reading-positions) came from independent host code and synthetic text and image fixtures. The scale values were supplied to an offscreen renderer. Physical display density and guest interaction were outside the measurements. Only the written observations are published here.
+
+[阅读位置与图像恢复记录](../CHANGELOG.md#independent-reading-positions)来自自研宿主组件和自造图文样例。离屏渲染使用指定的比例，未测物理屏幕密度或客体交互。此次公开内容仅含研究说明。
