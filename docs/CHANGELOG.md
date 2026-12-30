@@ -177,3 +177,18 @@ Each 152 × 160 page has 72,960 RGB bytes. The comparison included the P6 header
 The command-line and in-memory Mac views agreed on 136 bookmark observations across eight runs. A separate hidden-window check used programmatic button actions. All 96 comparisons after switching from original size to fit and back reproduced the same bitmap at the chosen render scale. These checks cover in-memory state. Reopening a new session starts a fresh reading history.
 
 在 ARM64 Mac 上，两个会话打开同一份自造长文。第一个会话跨列表页返回后仍停在正文第二页，关闭它也没有改变另一个会话的阅读位置。八组运行中，命令行与 Mac 离屏界面的 136 条书签观察一致。独立的离屏图像测试在三种指定比例下由原图切到适配再恢复，96 次位图对照全部一致。隐藏窗口仅通过程序调用控件。实体键盘、可见窗口、跨进程保存和客体长文交付仍待验证。
+
+<a id="resume-after-reordering"></a>
+## 2026-12-30 · Resuming a document after the list changes / 文件重排后接着读
+
+A file moved from the second list page to the first when two other files were renamed. An earlier reader searched only the old page. The Mac reader now treats that page as a hint and looks up the document by its stable identifier. After a round trip through both lists, it reopened the same third page of text at UTF-16 offset 16. All 72,960 RGB bytes matched the original page.
+
+The caller keeps the bookmark in memory and supplies the document version. When the version changes, selecting that document starts it on page one, even if the window already remembers page two. Selecting another file leaves the restart pending. These checks used programmatic actions in hidden windows. Saving across process restarts and visible keyboard navigation remain open.
+
+A separate comparison used the existing host SDK. We compared 74 buffers from two Mac ARM64 builds with saved Debian ARM64 outputs. All bytes matched, including the padding in 56 four-channel buffers. This measurement covers the common SDK. The new recovery controls were tested on Mac only.
+
+两份文件改名后，另一个文档从列表第二页移到了第一页。旧版只在原页查找。现在阅读器按稳定标识找到它，在两种目录顺序之间往返后仍打开正文第三页，UTF-16 偏移为 16，72,960 字节 RGB 与原页一致。
+
+书签由调用方保存在内存中，文档版本也由调用方提供。窗口曾停在第二页时，换版后首次选择该文档会从首页开始。先读其他文档不会消除这次提示。测试通过程序调用隐藏窗口控件完成，跨进程保存和前台键盘操作仍待验证。
+
+另用既有宿主 SDK 对照两种 Mac ARM64 构建与 Debian ARM64 留存的 74 份缓冲，所有字节一致，包括 56 份四通道缓冲的行尾填充。新增续读功能仅在 Mac 验证。

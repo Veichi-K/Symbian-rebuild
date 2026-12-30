@@ -114,6 +114,6 @@ Use the same document identifier and UTF-16 position to compare a list selection
 
 ## Continue reading across sessions
 
-A bookmark currently lasts for one session. The next useful test is reopening an unchanged synthetic document in a new session and confirming its identifier, page and UTF-16 offset. Keep that test separate from layout changes, visible keyboard navigation and installation on another operating system.
+The host can now [reopen a page after a list change](CHANGELOG.md#resume-after-reordering) with a record held by its caller. Next, connect the layout controls to the reader so that changing text width keeps the same passage visible. Check the document identifier and the range of text on screen, then return to the original width and compare the pixels. Track persistence, visible interaction and native guest delivery separately.
 
-当前书签只在会话内保留。下一步先验证重新建立会话后，未变更的自造文档能否恢复标识、页码与 UTF-16 位置。重排后的定位、前台键盘交互和其他操作系统的安装另行验收。
+宿主现可用调用方持有的记录在目录重排后续读。下一步将版式切换接入阅读界面，改变宽度时核对文档标识与当前可读文字范围，恢复原宽后比较像素。跨进程保存、前台交互与原生客体交付分别验收。

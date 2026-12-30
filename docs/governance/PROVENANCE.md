@@ -144,3 +144,9 @@ The [page comparisons](../CHANGELOG.md#portable-page-export) use synthetic docum
 The [reading-position observations](../CHANGELOG.md#independent-reading-positions) came from independent host code and synthetic text and image fixtures. The scale values were supplied to an offscreen renderer. Physical display density and guest interaction were outside the measurements. Only the written observations are published here.
 
 [阅读位置与图像恢复记录](../CHANGELOG.md#independent-reading-positions)来自自研宿主组件和自造图文样例。离屏渲染使用指定的比例，未测物理屏幕密度或客体交互。此次公开内容仅含研究说明。
+
+## Reading recovery and host pixel comparison
+
+The [reading recovery note](../CHANGELOG.md#resume-after-reordering) describes independent host components tested with synthetic documents. The Mac tests produced new buffers. The Linux comparison used retained output from a separate run. The published contribution is the project’s written account under the [existing documentation grant](../../LICENSES/LICENSE-GRANTS.md). It includes no application sources, fonts, raw buffers or guest materials.
+
+[续读记录](../CHANGELOG.md#resume-after-reordering)来自自研宿主组件与自造文档。Mac 重新生成缓冲，Linux 对照取自先前独立运行。本次按既有文档许可发布项目原创说明，未包含程序源码、字形、原始缓冲或客体材料。
