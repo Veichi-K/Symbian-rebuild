@@ -150,3 +150,9 @@ The [reading-position observations](../CHANGELOG.md#independent-reading-position
 The [reading recovery note](../CHANGELOG.md#resume-after-reordering) describes independent host components tested with synthetic documents. The Mac tests produced new buffers. The Linux comparison used retained output from a separate run. The published contribution is the project’s written account under the [existing documentation grant](../../LICENSES/LICENSE-GRANTS.md). It includes no application sources, fonts, raw buffers or guest materials.
 
 [续读记录](../CHANGELOG.md#resume-after-reordering)来自自研宿主组件与自造文档。Mac 重新生成缓冲，Linux 对照取自先前独立运行。本次按既有文档许可发布项目原创说明，未包含程序源码、字形、原始缓冲或客体材料。
+
+## Reading position and picture previews
+
+The [host measurements](../CHANGELOG.md#reading-across-hosts) use project-authored readers and synthetic text and images. Both ARM64 hosts ran fresh builds of the shared component. Only macOS ran the hidden window checks. This entry publishes original research text under the existing CC BY 4.0 grant. It includes no code, fixtures, fonts, buffers or guest software.
+
+[宿主测试记录](../CHANGELOG.md#reading-across-hosts)来自项目自研阅读组件及自造图文。两个 ARM64 宿主均重新编译并运行共享组件，隐藏窗仅在 macOS 验证。本次依照既有 CC BY 4.0 授权发布原创研究文字，未包含代码、样本、字体、像素缓冲或客体软件。

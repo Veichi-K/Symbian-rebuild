@@ -108,12 +108,12 @@ The next guest milestone is a complete normal delivery of the longer text, inclu
 
 ## Reopening a saved page
 
-Use the same document identifier and UTF-16 position to compare a list selection, a reopened page and its exported pixels. Next, check an independent Linux build through the installed CMake packages. Track visible-window tests and guest document delivery separately.
+Use the same document identifier and UTF-16 position to compare a list selection, a reopened page and its exported pixels. The [relocated package check](CHANGELOG.md#reading-across-hosts) now covers ARM64 Linux. Track visible-window tests and guest document delivery separately.
 
-用同一文档标识和 UTF-16 位置核对列表选择、再次打开的页面和导出图像。下一步在 Linux 上通过安装后的 CMake 包独立构建。可见窗口交互与客体长文交付分别验收。
+用同一文档标识和 UTF-16 位置核对列表选择、再次打开的页面和导出图像。[安装包移位验证](CHANGELOG.md#reading-across-hosts)现已覆盖 ARM64 Linux。可见窗口交互与客体长文交付分别验收。
 
 ## Continue reading across sessions
 
-The host can now [reopen a page after a list change](CHANGELOG.md#resume-after-reordering) with a record held by its caller. Next, connect the layout controls to the reader so that changing text width keeps the same passage visible. Check the document identifier and the range of text on screen, then return to the original width and compare the pixels. Track persistence, visible interaction and native guest delivery separately.
+The [host reader](CHANGELOG.md#reading-across-hosts) can suspend a page while showing a picture. Next, connect the document list, recent items and picture viewer in one minimal client. Close the view, create a new one and reopen the same passage from an in-memory record. Check title, version, text position and pixels after a rename. Track restart persistence, foreground interaction and Symbian service delivery separately.
 
-宿主现可用调用方持有的记录在目录重排后续读。下一步将版式切换接入阅读界面，改变宽度时核对文档标识与当前可读文字范围，恢复原宽后比较像素。跨进程保存、前台交互与原生客体交付分别验收。
+[宿主阅读器](CHANGELOG.md#reading-across-hosts)已能在看图时保留当前页。下一步把目录、最近阅读和图片预览接入一个最小客户端。关闭视图再新建，用内存记录回到同一段落，文件改名后核对标题、版本、文字位置和像素。跨启动保存、前台交互与 Symbian 服务交付分别验收。

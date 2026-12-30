@@ -192,3 +192,18 @@ A separate comparison used the existing host SDK. We compared 74 buffers from tw
 书签由调用方保存在内存中，文档版本也由调用方提供。窗口曾停在第二页时，换版后首次选择该文档会从首页开始。先读其他文档不会消除这次提示。测试通过程序调用隐藏窗口控件完成，跨进程保存和前台键盘操作仍待验证。
 
 另用既有宿主 SDK 对照两种 Mac ARM64 构建与 Debian ARM64 留存的 74 份缓冲，所有字节一致，包括 56 份四通道缓冲的行尾填充。新增续读功能仅在 Mac 验证。
+
+<a id="reading-across-hosts"></a>
+## 2026-12-31 · Switching from text to pictures and back / 看图后回到原来的段落
+
+Two hidden Mac windows opened the same sample text at different positions. In one window we changed the reading width, viewed a BMP and a PNG, then returned to the text. The reader kept its UTF-16 offset of 81 and reproduced the whole page buffer. The second window stayed at offset 162. The test invoked the controls programmatically. Visible interaction and saving progress across launches remain untested.
+
+An independent C11 caller exposed a packaging error. The installed headers declared two bookmark functions that the library omitted. After adding their existing implementation, we moved the installation and built fresh callers on ARM64 macOS and Debian. A renamed file moved between list pages and reopened at offset 12. Its new title changed the pixels, so we compared it with a direct open under the new name. The two frames matched. Restoring the old name reproduced the original frame.
+
+The C++17 caller also reproduced nine page buffers and three state tables on both hosts in regular and instrumented builds. These are host measurements. Delivery of a long document by the original Symbian service remains unconfirmed.
+
+两扇隐藏的 Mac 窗口打开同一篇样文，停在不同段落。第一扇窗调整阅读宽度，查看 BMP 和 PNG 后回到正文，UTF-16 偏移仍为 81，整页像素与切换前一致。第二扇窗一直停在偏移 162。测试由程序调用控件，前台交互与跨启动保存进度仍待验证。
+
+独立 C11 调用方发现安装头声明的两个书签函数没有编入库。补入已有实现后，我们在 ARM64 版 macOS 和 Debian 上搬移安装目录，重新构建调用方。文件改名后移到另一列表页，重新打开仍停在偏移 12。标题变化会改变像素，因此我们将恢复结果与直接打开新文件名的同页比较，两帧完全一致。恢复旧名后，整页又与原帧一致。
+
+两个宿主的普通构建和插桩构建中，C++17 调用方输出的九份页面缓冲、三份状态表也逐一匹配。原 Symbian 服务能否完整交付长文仍待验证。
