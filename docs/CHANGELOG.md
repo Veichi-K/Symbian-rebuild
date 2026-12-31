@@ -233,3 +233,14 @@ We reconstructed the 480 × 704 app window from the sample texts and drawing rul
 一次只读 QEMU 会话记录显示，同一个 ARM32 Symbian 应用可以列出并打开四份样文。文件列表与独立阅读器的排序不同。应用按文件名找到稳定标识，分别保存阅读位置。浏览多语言样文和空文后，长短文重新打开时分别回到 UTF-16 偏移 67 和 19。六次返回均回到对应行，应用正常退出，未观测到磁盘写入。
 
 我们根据样文和绘制规则重建了 480 × 704 的应用窗口。按实际每行 540 个 RGB 三元组读取，19 帧共 6,420,480 个像素全部匹配。按图像头声明的 539 像素读取，1,362,115 个像素不符。截图格式仍待修正，缺失字形仍显示为问号。
+
+<a id="native-mixed-reading"></a>
+## 2027-01-01 — Reading text and images in one folder / 同目录图文阅读
+
+In one read-only emulator session, the file list held four sample documents and three image files. After the decoder reported an error on a damaged BMP, the reader returned to the selected row and opened a valid BMP again. The two BMP views and one PNG view matched all 371,424 pixels computed from the original samples. An earlier run had stopped because a background check sampled the image itself. The check now uses the drawn rectangle.
+
+在一次只读模拟器会话中，文件列表包含四份样文和三个图像文件。损坏的 BMP 触发解码错误后，阅读器回到原选中行，并能再次打开正常 BMP。两次 BMP 和一次 PNG 的显示区域共 371,424 个像素，均与按原样图计算的像素一致。此前一次运行因背景检查取到了图内像素而中止。修订后的检查根据实际绘制矩形选点。
+
+In a separate run, the text service delivered a 91-byte sample as 182 bytes of UTF-16LE in six frames after one retry. The reader displayed both pages, returned to the list and exited normally. This single observation leaves timing under other conditions open. Both tests used project-created files. Physical devices and reading positions across restarts remain untested.
+
+在另一次独立运行中，正文服务将 91 字节样文转为 182 字节 UTF-16LE，重试一次后完成六帧交付。阅读器显示了两页正文，返回列表并正常退出。其他调度条件下的交付时限仍待验证。两项测试均使用项目自造文件，未测试真机或跨启动续读。

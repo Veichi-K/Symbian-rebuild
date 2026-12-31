@@ -168,3 +168,9 @@ The [session report](../CHANGELOG.md#native-reading-session) describes project-a
 The [file-list report](../CHANGELOG.md#native-file-list) uses project-authored samples and an independent review of a recorded read-only emulator session. Pixel counts cover the application window. The existing CC BY 4.0 grant covers this original text. No capture, font, source code or disk image accompanies the report.
 
 [文件列表报告](../CHANGELOG.md#native-file-list)依据项目自造样文和对既有只读模拟器会话的独立复核。像素统计仅覆盖应用窗口。原创说明沿用既有 CC BY 4.0 授权，未附截图、字体、源代码或磁盘镜像。
+
+## Mixed reading measurements / 图文阅读测量
+
+The [reading report](../CHANGELOG.md#native-mixed-reading) summarizes two separate read-only emulator runs. Image counts cover only the three displayed image regions. The existing CC BY 4.0 grant applies to the original explanatory text. This update includes no files from the test environment.
+
+[阅读报告](../CHANGELOG.md#native-mixed-reading)分别说明两次只读模拟器运行的结果。像素统计仅涵盖三次图像显示区域。原创说明沿用现有 CC BY 4.0 授权，本次更新未附测试环境中的文件。

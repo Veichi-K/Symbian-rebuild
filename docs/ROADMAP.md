@@ -129,3 +129,9 @@ The [native reader](CHANGELOG.md#native-reading-session) now keeps two positions
 [Reading from the file list](CHANGELOG.md#native-file-list) works within one process. The next milestone is to deliver a longer document through the separate text service, verify every page and return to the selected row after a clean exit. Reading positions across restarts and standard full-screen captures remain unverified.
 
 [文件列表内阅读](CHANGELOG.md#native-file-list)已在同一进程中完成。接下来要通过独立正文服务交付长文，逐页核实内容，确认阅读器正常退出并返回所选行。跨启动续读和标准整屏截图仍待验证。
+
+## From separate sessions to one workflow / 从独立会话走向连续操作
+
+The [two recorded sessions](CHANGELOG.md#native-mixed-reading) establish separate results for text delivery and mixed browsing. Next, open a document through the text service from the mixed list, switch to an image and return to the same document and page. Verify the selected item, the displayed content and resource release in one read-only session.
+
+[两次会话](CHANGELOG.md#native-mixed-reading)分别验证了正文交付和图文浏览。下一步从混合列表经正文服务打开文档，切换到图片，再回到原文档和页码。在同一次只读会话中核对选中项、显示内容与资源释放。
