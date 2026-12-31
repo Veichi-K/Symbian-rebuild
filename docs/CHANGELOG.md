@@ -222,3 +222,14 @@ Separately, closing a hidden Mac window while a document was absent from the lis
 截图头声明每行 539 像素，实际数据每行占 540 个 RGB 三元组。按声明宽度读取，12 个正文区域合计 152,064 个像素中有 97,469 个符合预期。按实测行跨度读取，全部匹配。原始截图的头部仍有偏差，字形表未覆盖的字符显示为替代符。
 
 另在 Mac 隐藏窗口中发现，文档暂时移出目录时关闭窗口，可能丢失该文档的书签。现在调用方可以单独保留缺项，恢复前核对版本。安装目录搬移后，ARM64 macOS 与 Debian 的 C11、C++17 调用方在普通及插桩构建中共生成 60 对逐字节相同的页面缓冲。可见窗口交互仍待实测。
+
+<a id="native-file-list"></a>
+## 2026-12-31 · Four documents in the file browser / 在文件浏览器里阅读四份文档
+
+In a recorded read-only QEMU session, the same ARM32 Symbian app displayed a file list and opened four sample documents. The list sorted the names differently from the standalone reader. Looking up each name by its stable ID kept both reading positions intact. After visiting the multilingual and empty samples, the long and short documents reopened at UTF-16 offsets 67 and 19. All six returns led back to the expected rows. The app exited normally without a disk write.
+
+We reconstructed the 480 × 704 app window from the sample texts and drawing rules. Across 19 captures, all 6,420,480 pixels matched when each row occupied 540 RGB triples. Using the declared width of 539 produced 1,362,115 mismatches. The capture format remains an open issue. Unsupported glyphs still display as question marks.
+
+一次只读 QEMU 会话记录显示，同一个 ARM32 Symbian 应用可以列出并打开四份样文。文件列表与独立阅读器的排序不同。应用按文件名找到稳定标识，分别保存阅读位置。浏览多语言样文和空文后，长短文重新打开时分别回到 UTF-16 偏移 67 和 19。六次返回均回到对应行，应用正常退出，未观测到磁盘写入。
+
+我们根据样文和绘制规则重建了 480 × 704 的应用窗口。按实际每行 540 个 RGB 三元组读取，19 帧共 6,420,480 个像素全部匹配。按图像头声明的 539 像素读取，1,362,115 个像素不符。截图格式仍待修正，缺失字形仍显示为问号。

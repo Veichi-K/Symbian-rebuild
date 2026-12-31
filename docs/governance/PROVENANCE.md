@@ -162,3 +162,9 @@ The [host measurements](../CHANGELOG.md#reading-across-hosts) use project-author
 The [session report](../CHANGELOG.md#native-reading-session) describes project-authored test texts, two matching builds of an ARM32 application and a reanalysis of one recorded emulator run. The host measurements came from separate builds. This release covers original explanatory text under the existing CC BY 4.0 grant. It contains no firmware, capture files, source package or third-party fonts.
 
 [本次测量](../CHANGELOG.md#native-reading-session)使用项目自造样文、两次一致的 ARM32 应用构建及一次既有模拟器运行的复核结果。宿主测量来自独立构建。本次按既有 CC BY 4.0 授权发布项目原创说明，未附固件、截屏、源码包或第三方字体。
+
+## File-list reading measurements / 文件列表阅读测量
+
+The [file-list report](../CHANGELOG.md#native-file-list) uses project-authored samples and an independent review of a recorded read-only emulator session. Pixel counts cover the application window. The existing CC BY 4.0 grant covers this original text. No capture, font, source code or disk image accompanies the report.
+
+[文件列表报告](../CHANGELOG.md#native-file-list)依据项目自造样文和对既有只读模拟器会话的独立复核。像素统计仅覆盖应用窗口。原创说明沿用既有 CC BY 4.0 授权，未附截图、字体、源代码或磁盘镜像。

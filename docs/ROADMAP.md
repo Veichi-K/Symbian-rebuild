@@ -123,3 +123,9 @@ The [host reader](CHANGELOG.md#reading-across-hosts) can suspend a page while sh
 The [native reader](CHANGELOG.md#native-reading-session) now keeps two positions in one process. Next, follow an existing file selection into the reader, verify the first page and the return to the selected row, and check resource release on exit. Test the legacy long-text service separately. A capture with matching width and row length is still needed for full-frame comparisons.
 
 [原生阅读器](CHANGELOG.md#native-reading-session)已在同一进程内保留两个阅读位置。下一步从现有文件列表打开文档，核对第一页、返回时的选中行和退出时的资源释放。旧服务的长文交付单独验收。整帧对照还需取得声明宽度与实际行长相符的截图。
+
+## Reading across processes / 跨进程阅读
+
+[Reading from the file list](CHANGELOG.md#native-file-list) works within one process. The next milestone is to deliver a longer document through the separate text service, verify every page and return to the selected row after a clean exit. Reading positions across restarts and standard full-screen captures remain unverified.
+
+[文件列表内阅读](CHANGELOG.md#native-file-list)已在同一进程中完成。接下来要通过独立正文服务交付长文，逐页核实内容，确认阅读器正常退出并返回所选行。跨启动续读和标准整屏截图仍待验证。
