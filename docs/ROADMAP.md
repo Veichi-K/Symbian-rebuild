@@ -117,3 +117,9 @@ Use the same document identifier and UTF-16 position to compare a list selection
 The [host reader](CHANGELOG.md#reading-across-hosts) can suspend a page while showing a picture. Next, connect the document list, recent items and picture viewer in one minimal client. Close the view, create a new one and reopen the same passage from an in-memory record. Check title, version, text position and pixels after a rename. Track restart persistence, foreground interaction and Symbian service delivery separately.
 
 [宿主阅读器](CHANGELOG.md#reading-across-hosts)已能在看图时保留当前页。下一步把目录、最近阅读和图片预览接入一个最小客户端。关闭视图再新建，用内存记录回到同一段落，文件改名后核对标题、版本、文字位置和像素。跨启动保存、前台交互与 Symbian 服务交付分别验收。
+
+## From the reader to the native file list / 从独立阅读器接回原生文件列表
+
+The [native reader](CHANGELOG.md#native-reading-session) now keeps two positions in one process. Next, follow an existing file selection into the reader, verify the first page and the return to the selected row, and check resource release on exit. Test the legacy long-text service separately. A capture with matching width and row length is still needed for full-frame comparisons.
+
+[原生阅读器](CHANGELOG.md#native-reading-session)已在同一进程内保留两个阅读位置。下一步从现有文件列表打开文档，核对第一页、返回时的选中行和退出时的资源释放。旧服务的长文交付单独验收。整帧对照还需取得声明宽度与实际行长相符的截图。

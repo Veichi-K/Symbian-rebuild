@@ -156,3 +156,9 @@ The [reading recovery note](../CHANGELOG.md#resume-after-reordering) describes i
 The [host measurements](../CHANGELOG.md#reading-across-hosts) use project-authored readers and synthetic text and images. Both ARM64 hosts ran fresh builds of the shared component. Only macOS ran the hidden window checks. This entry publishes original research text under the existing CC BY 4.0 grant. It includes no code, fixtures, fonts, buffers or guest software.
 
 [宿主测试记录](../CHANGELOG.md#reading-across-hosts)来自项目自研阅读组件及自造图文。两个 ARM64 宿主均重新编译并运行共享组件，隐藏窗仅在 macOS 验证。本次依照既有 CC BY 4.0 授权发布原创研究文字，未包含代码、样本、字体、像素缓冲或客体软件。
+
+## Native reading measurements / 原生阅读测量
+
+The [session report](../CHANGELOG.md#native-reading-session) describes project-authored test texts, two matching builds of an ARM32 application and a reanalysis of one recorded emulator run. The host measurements came from separate builds. This release covers original explanatory text under the existing CC BY 4.0 grant. It contains no firmware, capture files, source package or third-party fonts.
+
+[本次测量](../CHANGELOG.md#native-reading-session)使用项目自造样文、两次一致的 ARM32 应用构建及一次既有模拟器运行的复核结果。宿主测量来自独立构建。本次按既有 CC BY 4.0 授权发布项目原创说明，未附固件、截屏、源码包或第三方字体。

@@ -207,3 +207,18 @@ The C++17 caller also reproduced nine page buffers and three state tables on bot
 独立 C11 调用方发现安装头声明的两个书签函数没有编入库。补入已有实现后，我们在 ARM64 版 macOS 和 Debian 上搬移安装目录，重新构建调用方。文件改名后移到另一列表页，重新打开仍停在偏移 12。标题变化会改变像素，因此我们将恢复结果与直接打开新文件名的同页比较，两帧完全一致。恢复旧名后，整页又与原帧一致。
 
 两个宿主的普通构建和插桩构建中，C++17 调用方输出的九份页面缓冲、三份状态表也逐一匹配。原 Symbian 服务能否完整交付长文仍待验证。
+
+<a id="native-reading-session"></a>
+## 2026-12-31 · Returning to a page in a native app / 原生应用如何回到上次读到的位置
+
+In a read-only QEMU session, a standalone ARM32 Symbian application read four small documents once each. After visiting the multilingual and empty samples, it reopened the longer and shorter texts at UTF-16 offsets 67 and 19. Moving back a page in the longer text changed its next opening position to 0. No disk writes were observed. This tests memory within one process. Delivery through the older service and persistence across restarts remain open.
+
+The capture header says 539 pixels per row. The payload occupies 540 RGB triples per row. Across 12 text views, the declared width gave 97,469 matching pixels out of 152,064 in the text area. Using the observed row spacing matched all 152,064. The original captures still have inconsistent headers. Unsupported characters use fallback marks.
+
+Separately, closing a hidden Mac window while a document was absent from the list could drop its bookmark. The caller can now retain missing entries separately and check versions on restore. After relocating the host libraries, C11 and C++17 consumers on ARM64 macOS and Debian produced byte-identical output across 60 page buffers in regular and instrumented builds. Visible window interaction remains untested.
+
+在 QEMU 只读会话中，独立 ARM32 Symbian 应用各读一次四篇自造样文。浏览多语言样文和空文后，长短文分别回到 UTF-16 偏移 67 和 19。把长文翻回前一页后，再次打开从 0 开始。没有观测到磁盘写入。进度保留在同一进程内，旧服务长文交付和重启后恢复仍待验证。
+
+截图头声明每行 539 像素，实际数据每行占 540 个 RGB 三元组。按声明宽度读取，12 个正文区域合计 152,064 个像素中有 97,469 个符合预期。按实测行跨度读取，全部匹配。原始截图的头部仍有偏差，字形表未覆盖的字符显示为替代符。
+
+另在 Mac 隐藏窗口中发现，文档暂时移出目录时关闭窗口，可能丢失该文档的书签。现在调用方可以单独保留缺项，恢复前核对版本。安装目录搬移后，ARM64 macOS 与 Debian 的 C11、C++17 调用方在普通及插桩构建中共生成 60 对逐字节相同的页面缓冲。可见窗口交互仍待实测。
