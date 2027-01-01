@@ -141,3 +141,9 @@ The [two recorded sessions](CHANGELOG.md#native-mixed-reading) establish separat
 The [combined reading session](CHANGELOG.md#multi-document-ipc) reached the page restoration goal above for three registered texts. Next, distinguish a successful empty read from a failed read. Check that an empty document opens on a blank page, that returning selects the correct row, and that a subsequent image error leaves the previous reading position intact.
 
 [连续阅读实测](CHANGELOG.md#multi-document-ipc)已在三份登记样文范围内达到上一阶段的回位目标。下一步区分成功读到空文档与读取失败。验收时应看到空白页，返回后选中原行，随后发生图片解码错误也应保留之前的阅读位置。
+
+## From the host prototype to the emulator / 从宿主试点到原生应用验证
+
+[Two bookmarks and image recovery](CHANGELOG.md#two-bookmarks) now work together for the recorded samples. The next native milestone is to build the reading application with a small additional glyph set, then compare it with a variant that visually disables controls while a document is loading. Capture the rendered characters, the waiting state and the return to the file list. Empty documents still use a local path.
+
+[两份书签和图片错误恢复](CHANGELOG.md#two-bookmarks)已在固定样例中共同通过验证。下一步先构建带有限新增字形的阅读应用，再与加载文档期间显示控件禁用状态的版本比较。验收应捕获实际字形、等待状态和返回文件列表的画面。空文档仍走本地路径。

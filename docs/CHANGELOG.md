@@ -255,3 +255,18 @@ In one read-only emulator session, the reader opened a long sample, a short samp
 We compared the entire 480 × 704 application area in 15 captures against the expected layout and pixels for these project-created samples. All 5,068,800 pixels matched. The test used three registered document paths and placeholder glyphs for unsupported characters. Arbitrary folders, complete Unicode rendering, physical devices and restoration after a restart remain untested.
 
 我们按自造样文和图片的预期布局，逐一核对 15 帧中 480 × 704 的应用区域，5,068,800 个像素全部一致。测试使用三条预先登记的文档路径，缺少的字形仍以替代符显示。任意目录、完整 Unicode 渲染、真机及跨启动续读均未验证。
+
+<a id="two-bookmarks"></a>
+## Two bookmarks and image error recovery / 双书签与图片错误恢复
+
+In two read-only emulator sessions, the reader opened a long sample and a short one, turned to the second page of each, then reopened them in reverse order. The short sample resumed at UTF-16 offset 19 and the long sample at 67. In both sessions, each restored page matched its earlier capture byte for byte.
+
+在两次只读模拟器会话中，阅读器先后将长文和短文翻至第二页，再按相反顺序打开。短文恢复到 UTF-16 单元偏移 19，长文恢复到 67。两次会话中，恢复后的页面截图都与各自先前的截图逐字节相同。
+
+The first session included an empty document. The application displayed one blank page locally without starting a text service for it. In the second, a sample bitmap failed to decode. Returning to the list kept that file selected. A valid bitmap then opened normally, and both reading positions survived.
+
+第一次会话还打开了一份空文档。应用在本地显示一个空白页，这一步没有启动正文服务。第二次会话中，一张样图解码失败，返回列表后仍选中该文件。随后另一张正常图片成功打开，两份文档的阅读位置也都保留了下来。
+
+We checked the 480 × 704 application area in 28 captures against independently reconstructed pixels. All 9,461,760 pixels matched. These observations cover fixed samples within each session. Cross-restart persistence and physical devices remain untested.
+
+我们独立重绘了 28 帧中 480 × 704 的应用区域，逐一核对的 9,461,760 个像素全部一致。结果仅覆盖固定样文在各次会话内的表现，跨启动保存和真机运行仍待验证。

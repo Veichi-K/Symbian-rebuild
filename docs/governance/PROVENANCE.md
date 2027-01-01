@@ -180,3 +180,9 @@ The [reading report](../CHANGELOG.md#native-mixed-reading) summarizes two separa
 The [page restoration report](../CHANGELOG.md#multi-document-ipc) describes a single emulator session. The comparison counts only the application area, using the stored row spacing of the captures. The existing CC BY 4.0 grant covers the original research text. No implementation, captures, logs or system images accompany it.
 
 [续读报告](../CHANGELOG.md#multi-document-ipc)记录一次模拟器会话。比对按截图的实际行距读取，仅统计应用区域。原创研究文字沿用现有 CC BY 4.0 授权，本次未附实现代码、截图、日志或系统镜像。
+
+## Two reading positions / 两份阅读位置
+
+The [bookmark measurements](../CHANGELOG.md#two-bookmarks) come from two archived runs with project-created samples. The pixel count includes only the application region in 13 and 15 frames respectively. The original explanatory text follows the existing CC BY 4.0 grant. This update distributes no captures, application binaries, fonts or firmware.
+
+[书签测量](../CHANGELOG.md#two-bookmarks)取自两次使用项目自造样例的既有运行记录。像素数仅统计两组各 13 帧和 15 帧中的应用区域。原创说明沿用既有 CC BY 4.0 授权，本次未分发截图、应用程序、字体或固件。
