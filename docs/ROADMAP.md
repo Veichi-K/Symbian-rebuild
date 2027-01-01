@@ -135,3 +135,9 @@ The [native reader](CHANGELOG.md#native-reading-session) now keeps two positions
 The [two recorded sessions](CHANGELOG.md#native-mixed-reading) establish separate results for text delivery and mixed browsing. Next, open a document through the text service from the mixed list, switch to an image and return to the same document and page. Verify the selected item, the displayed content and resource release in one read-only session.
 
 [两次会话](CHANGELOG.md#native-mixed-reading)分别验证了正文交付和图文浏览。下一步从混合列表经正文服务打开文档，切换到图片，再回到原文档和页码。在同一次只读会话中核对选中项、显示内容与资源释放。
+
+## Empty documents and recovery / 空文档与错误恢复
+
+The [combined reading session](CHANGELOG.md#multi-document-ipc) reached the page restoration goal above for three registered texts. Next, distinguish a successful empty read from a failed read. Check that an empty document opens on a blank page, that returning selects the correct row, and that a subsequent image error leaves the previous reading position intact.
+
+[连续阅读实测](CHANGELOG.md#multi-document-ipc)已在三份登记样文范围内达到上一阶段的回位目标。下一步区分成功读到空文档与读取失败。验收时应看到空白页，返回后选中原行，随后发生图片解码错误也应保留之前的阅读位置。

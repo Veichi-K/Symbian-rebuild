@@ -174,3 +174,9 @@ The [file-list report](../CHANGELOG.md#native-file-list) uses project-authored s
 The [reading report](../CHANGELOG.md#native-mixed-reading) summarizes two separate read-only emulator runs. Image counts cover only the three displayed image regions. The existing CC BY 4.0 grant applies to the original explanatory text. This update includes no files from the test environment.
 
 [阅读报告](../CHANGELOG.md#native-mixed-reading)分别说明两次只读模拟器运行的结果。像素统计仅涵盖三次图像显示区域。原创说明沿用现有 CC BY 4.0 授权，本次更新未附测试环境中的文件。
+
+## Page restoration measurements / 续读测量
+
+The [page restoration report](../CHANGELOG.md#multi-document-ipc) describes a single emulator session. The comparison counts only the application area, using the stored row spacing of the captures. The existing CC BY 4.0 grant covers the original research text. No implementation, captures, logs or system images accompany it.
+
+[续读报告](../CHANGELOG.md#multi-document-ipc)记录一次模拟器会话。比对按截图的实际行距读取，仅统计应用区域。原创研究文字沿用现有 CC BY 4.0 授权，本次未附实现代码、截图、日志或系统镜像。

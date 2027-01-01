@@ -18,6 +18,7 @@ Our work combines independent research and upstream open-source development to m
 
 In QEMU, an ARM64 kernel runs ARM32 E32 applications. In one read-only session the browser recovered from a damaged image, displayed another image and opened a document. Each return restored the selected file. Earlier tests showed a setting surviving normal emulator exit. Clean shutdown, power-loss recovery, a full desktop and modern hardware support remain open.
 
+- [Returning to a page after switching documents](docs/CHANGELOG.md#multi-document-ipc) · [切换文档后回到原页](docs/CHANGELOG.md#multi-document-ipc)
 - [Reading text and images in one folder](docs/CHANGELOG.md#native-mixed-reading) · [在同一目录阅读图文](docs/CHANGELOG.md#native-mixed-reading)
 - [Reading four documents from the file list](docs/CHANGELOG.md#native-file-list) · [从文件列表打开四份文档](docs/CHANGELOG.md#native-file-list)
 - [Resuming two documents in a native Symbian app](docs/CHANGELOG.md#native-reading-session) · [原生应用在两篇文档间续读](docs/CHANGELOG.md#native-reading-session)

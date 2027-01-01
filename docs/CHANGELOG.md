@@ -244,3 +244,14 @@ In one read-only emulator session, the file list held four sample documents and 
 In a separate run, the text service delivered a 91-byte sample as 182 bytes of UTF-16LE in six frames after one retry. The reader displayed both pages, returned to the list and exited normally. This single observation leaves timing under other conditions open. Both tests used project-created files. Physical devices and reading positions across restarts remain untested.
 
 在另一次独立运行中，正文服务将 91 字节样文转为 182 字节 UTF-16LE，重试一次后完成六帧交付。阅读器显示了两页正文，返回列表并正常退出。其他调度条件下的交付时限仍待验证。两项测试均使用项目自造文件，未测试真机或跨启动续读。
+
+<a id="multi-document-ipc"></a>
+## Returning to a page after switching documents / 切换文档后回到原页
+
+In one read-only emulator session, the reader opened a long sample, a short sample and a Unicode sample through a separate text service. After viewing an image and reopening the long sample, the reader returned to page two. Its captured frame matched the earlier page byte for byte. Each of the four opens used a fresh service process. The reader exited normally and the disk recorded no writes.
+
+在一次只读模拟器会话中，阅读器通过独立正文服务依次打开长文、短文和 Unicode 样文。查看图片后重开长文，阅读器回到第二页，截图与先前该页逐字节一致。四次打开各使用一个新的服务进程。阅读器正常退出，磁盘写入计数为零。
+
+We compared the entire 480 × 704 application area in 15 captures against the expected layout and pixels for these project-created samples. All 5,068,800 pixels matched. The test used three registered document paths and placeholder glyphs for unsupported characters. Arbitrary folders, complete Unicode rendering, physical devices and restoration after a restart remain untested.
+
+我们按自造样文和图片的预期布局，逐一核对 15 帧中 480 × 704 的应用区域，5,068,800 个像素全部一致。测试使用三条预先登记的文档路径，缺少的字形仍以替代符显示。任意目录、完整 Unicode 渲染、真机及跨启动续读均未验证。
