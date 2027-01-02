@@ -13,3 +13,6 @@ The measurements acknowledge NeoSymbian, Phorepoc, Nokia and Symbian contributor
 
 
 Independent historical components (SR-032, SR-033, SR-068, SR-064): Copyright 2026 Symbian-Redesign contributors; original GPT-Codex contributions. The four explicitly listed source files are Apache-2.0 per LICENSES/LICENSE-GRANTS.md; other files retain their respective terms.
+
+2027-01-02 · Additional upstream acknowledgments
+We thank the qembian contributors (https://github.com/emgfc/qembian) for their compatibility research and the MIT-licensed ordinal and execution-table analysis tools evaluated in our isolated development workflow. We also thank the nokia-an (https://github.com/afeimod/nokia-an), EKA2L1 and JL-Mod contributors for their emulator and Android interaction design references. See docs/upstream/UPSTREAM.md for exact upstream references and incorporation status. These acknowledgments do not imply affiliation, endorsement, relicensing, or that these projects have been merged into this public repository. Any redistributed material must retain the applicable original notices and license texts.
