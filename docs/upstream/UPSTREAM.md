@@ -34,3 +34,17 @@ These commits are provenance pointers, not the complete build lock and not claim
 | Emulator reference | [QEMU licensing](https://github.com/NeoSymbian/neoqemu/blob/f9e2369a4bb108e430c965878ef695743afb9983/qemu/LICENSE) identifies GPL version 2 for the emulator as a whole. [ARM virt](https://github.com/NeoSymbian/neoqemu/blob/f9e2369a4bb108e430c965878ef695743afb9983/qemu/hw/arm/virt.c) states version 2 or later. | Reference only. The repeat runs used a separately installed QEMU 11.1.4. |
 
 以上为逐文件来源核对摘要。上游实现、修改补丁、工具链、第三方资源及二进制均未随本批发布。 / Only source references and observations are published. Upstream implementations, patches, toolchains, resources and binaries remain excluded.
+
+## 2027-01-02 · Compatibility and Android experience research
+
+We gratefully acknowledge the authors and contributors of the following projects. The distinction between tools used in isolated research and reference-only work is intentional.
+
+| Project | Recorded revision | Role and status |
+|---|---|---|
+| [qembian (emgfc)](https://github.com/emgfc/qembian) | [debcf0e8758983bef07d370a21ce4217b33b131b](https://github.com/emgfc/qembian/commit/debcf0e8758983bef07d370a21ce4217b33b131b) | Two MIT-licensed analysis tools, `dso_ordinals.py` and `exec_table.py`, evaluated and reused in isolated compatibility checks; original license and provenance retained. Not yet distributed in this public repository. Other components retain their own terms. |
+| [nokia-an (afeimod)](https://github.com/afeimod/nokia-an) | [ff7fae4adf604c02d13abdcf8385d05735a250ae](https://github.com/afeimod/nokia-an/commit/ff7fae4adf604c02d13abdcf8385d05735a250ae) | Android handset UI, input and display architecture studied as a reference; GPL-3.0 project, no code merged or redistributed. |
+| EKA2L1 / EKA2L1-Mod and JL-Mod | Upstream relationships examined through nokia-an | Reference only: Symbian application and Java ME compatibility, no incorporation claimed. |
+
+The work remains independent; these projects are not represented as endorsing Symbian Rebuild. Future integration will document the exact files, revision, author notices, applicable license, modifications and validation. Acknowledgment alone is not a redistribution license.
+
+中文：感谢 qembian、nokia-an、EKA2L1 及 JL-Mod 作者与贡献者。qembian 的两项 MIT 分析工具已在隔离的研发验收中使用，尚未随公开仓分发；其余为研究参考，未合并代码。后续正式融合时将逐项补充来源、版本、许可和验证记录。
