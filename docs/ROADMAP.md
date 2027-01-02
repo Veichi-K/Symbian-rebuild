@@ -147,3 +147,9 @@ The [combined reading session](CHANGELOG.md#multi-document-ipc) reached the page
 [Two bookmarks and image recovery](CHANGELOG.md#two-bookmarks) now work together for the recorded samples. The next native milestone is to build the reading application with a small additional glyph set, then compare it with a variant that visually disables controls while a document is loading. Capture the rendered characters, the waiting state and the return to the file list. Empty documents still use a local path.
 
 [两份书签和图片错误恢复](CHANGELOG.md#two-bookmarks)已在固定样例中共同通过验证。下一步先构建带有限新增字形的阅读应用，再与加载文档期间显示控件禁用状态的版本比较。验收应捕获实际字形、等待状态和返回文件列表的画面。空文档仍走本地路径。
+
+### Verify the new builds / 验证新构建
+
+Both [reader variants](CHANGELOG.md#document-versions) now build. The next milestone is to observe actual glyphs, input availability while a document loads, and the return to the file list during read-only emulator runs. Linker warnings and the use of prebuilt Rust objects remain open build issues.
+
+[两版阅读器](CHANGELOG.md#document-versions)均已构建。下一步在只读模拟器会话中核对实际字形、文档加载期间的输入状态和返回列表的行为。链接警告和 Rust 对象的源级复编仍待处理。

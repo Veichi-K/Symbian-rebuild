@@ -270,3 +270,14 @@ The first session included an empty document. The application displayed one blan
 We checked the 480 × 704 application area in 28 captures against independently reconstructed pixels. All 9,461,760 pixels matched. These observations cover fixed samples within each session. Cross-restart persistence and physical devices remain untested.
 
 我们独立重绘了 28 帧中 480 × 704 的应用区域，逐一核对的 9,461,760 个像素全部一致。结果仅覆盖固定样文在各次会话内的表现，跨启动保存和真机运行仍待验证。
+
+<a id="document-versions"></a>
+## Reading positions after a document changes / 文档换版后的阅读位置
+
+The Mac preview now has a self-test for changing the sample directory while the reader is open. An unchanged document reopened at its saved position. When the long document changed version, the reader showed a notice and opened the new text on page one. A temporarily missing document kept its place through a handoff between processes. These checks used project-created files and no visible windows.
+
+Mac 预览应用增加了阅读期间切换样例目录的自检。同版文档恢复到原来的位置。长文换版后，阅读器显示更新提示，从新版第一页打开。文档暂时缺失时，应用在进程交接中保留了原位置。测试使用项目自造文件，全程没有显示窗口。
+
+We also built two ARM32 reader variants and the companion application twice on an Apple silicon Mac. Each pair of E32 files matched byte for byte. Four Rust object files came from earlier builds. The new binaries have yet to run in the emulator. In an offline comparison, an older screenshot differed from the expected rendering of five new glyphs at 174 pixels. The checker correctly rejected that screenshot as evidence for the new build.
+
+我们还在 Apple 芯片 Mac 上分别构建了两版 ARM32 阅读器及配套应用，每版两次生成的 E32 文件逐字节一致。构建复用了四个已有 Rust 对象。新程序尚未在模拟器中运行。离线对照发现，旧截图与五个新增字形的预期画面相差 174 个像素，验收工具据此拒绝了旧截图。

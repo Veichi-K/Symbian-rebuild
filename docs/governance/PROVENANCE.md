@@ -186,3 +186,9 @@ The [page restoration report](../CHANGELOG.md#multi-document-ipc) describes a si
 The [bookmark measurements](../CHANGELOG.md#two-bookmarks) come from two archived runs with project-created samples. The pixel count includes only the application region in 13 and 15 frames respectively. The original explanatory text follows the existing CC BY 4.0 grant. This update distributes no captures, application binaries, fonts or firmware.
 
 [书签测量](../CHANGELOG.md#two-bookmarks)取自两次使用项目自造样例的既有运行记录。像素数仅统计两组各 13 帧和 15 帧中的应用区域。原创说明沿用既有 CC BY 4.0 授权，本次未分发截图、应用程序、字体或固件。
+
+## Document versions and reader builds / 文档版本与阅读器构建
+
+The [reading-position report](../CHANGELOG.md#document-versions) describes our own measurements of sample files, repeat builds and an offline comparison. The text is covered by the existing CC BY 4.0 grant. This update distributes no binaries, source archives, fonts, images or device software.
+
+[阅读位置报告](../CHANGELOG.md#document-versions)记录项目对样例文件、重复构建和离线对照的独立测量。文字沿用既有 CC BY 4.0 授权。本次更新未分发二进制、源码包、字体、图片或设备软件。
