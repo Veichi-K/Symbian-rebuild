@@ -281,3 +281,14 @@ Mac 预览应用增加了阅读期间切换样例目录的自检。同版文档�
 We also built two ARM32 reader variants and the companion application twice on an Apple silicon Mac. Each pair of E32 files matched byte for byte. Four Rust object files came from earlier builds. The new binaries have yet to run in the emulator. In an offline comparison, an older screenshot differed from the expected rendering of five new glyphs at 174 pixels. The checker correctly rejected that screenshot as evidence for the new build.
 
 我们还在 Apple 芯片 Mac 上分别构建了两版 ARM32 阅读器及配套应用，每版两次生成的 E32 文件逐字节一致。构建复用了四个已有 Rust 对象。新程序尚未在模拟器中运行。离线对照发现，旧截图与五个新增字形的预期画面相差 174 个像素，验收工具据此拒绝了旧截图。
+
+<a id="reading-handoff"></a>
+## Reading across processes on macOS / 在 macOS 进程间续读
+
+One process passed four sample documents and their reading positions to a second process. The receiver reopened them in reverse order. The long and short samples returned to the second page at offsets 67 and 19 in UTF-16 code units. The Unicode and empty samples opened on page one. Both builds produced the same 263 bytes. A consistency check now rejects a record that claims multiple pages for empty text.
+
+两个 Mac 进程交接了四篇样例正文和阅读位置。接收端逆序打开文档，长文和短文均回到第二页，从文首计的偏移分别为 67 和 19 个 UTF-16 码元。含多种字符的样例和空文均回到第一页。普通版与插桩版输出的 263 字节完全一致。编解码器现在会拒绝把空文标为多页的记录。
+
+The test used fixed layout data. Separately, four ARM32 builds shared the same 199 imports. The latest reader executable matched across two fresh builds. Target execution, live focus changes and persistent bookmarks remain unverified.
+
+宿主测试使用固定排版数据。另行核对的四版 ARM32 程序具有相同的 199 项导入，最新版两次重新构建的可执行文件逐字节相同。新程序的目标端运行、实际焦点切换和跨启动书签仍待验证。

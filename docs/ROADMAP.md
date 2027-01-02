@@ -153,3 +153,9 @@ The [combined reading session](CHANGELOG.md#multi-document-ipc) reached the page
 Both [reader variants](CHANGELOG.md#document-versions) now build. The next milestone is to observe actual glyphs, input availability while a document loads, and the return to the file list during read-only emulator runs. Linker warnings and the use of prebuilt Rust objects remain open build issues.
 
 [两版阅读器](CHANGELOG.md#document-versions)均已构建。下一步在只读模拟器会话中核对实际字形、文档加载期间的输入状态和返回列表的行为。链接警告和 Rust 对象的源级复编仍待处理。
+
+## Reading position and focus / 阅读位置与焦点
+
+The [host handoff](CHANGELOG.md#reading-handoff) gives us four reference positions. In a read-only target session, check what the reader shows while loading, which inputs survive a focus change, and whether returning to the list preserves the selected document. Verify delivery to a separate reader process and a clean exit before reporting native handoff.
+
+[宿主交接测试](CHANGELOG.md#reading-handoff)提供了四个阅读位置基准。下一步在只读目标会话中观察加载画面、失焦前后按键和指针事件的顺序，以及返回列表后选中文档是否正确。原生跨进程续读需要独立验证接收、恢复阅读位置和正常退出。

@@ -18,6 +18,7 @@ Our work combines independent research and upstream open-source development to m
 
 In QEMU, an ARM64 kernel runs ARM32 E32 applications. In one read-only session the browser recovered from a damaged image, displayed another image and opened a document. Each return restored the selected file. Earlier tests showed a setting surviving normal emulator exit. Clean shutdown, power-loss recovery, a full desktop and modern hardware support remain open.
 
+- [Reading across processes on macOS](docs/CHANGELOG.md#reading-handoff) · [在 macOS 进程间续读](docs/CHANGELOG.md#reading-handoff)
 - [Reading positions after a document changes](docs/CHANGELOG.md#document-versions) · [文档换版后的阅读位置](docs/CHANGELOG.md#document-versions)
 - [Two bookmarks and image error recovery](docs/CHANGELOG.md#two-bookmarks) · [双书签与图片错误恢复](docs/CHANGELOG.md#two-bookmarks)
 - [Returning to a page after switching documents](docs/CHANGELOG.md#multi-document-ipc) · [切换文档后回到原页](docs/CHANGELOG.md#multi-document-ipc)

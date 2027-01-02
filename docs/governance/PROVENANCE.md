@@ -192,3 +192,9 @@ The [bookmark measurements](../CHANGELOG.md#two-bookmarks) come from two archive
 The [reading-position report](../CHANGELOG.md#document-versions) describes our own measurements of sample files, repeat builds and an offline comparison. The text is covered by the existing CC BY 4.0 grant. This update distributes no binaries, source archives, fonts, images or device software.
 
 [阅读位置报告](../CHANGELOG.md#document-versions)记录项目对样例文件、重复构建和离线对照的独立测量。文字沿用既有 CC BY 4.0 授权。本次更新未分发二进制、源码包、字体、图片或设备软件。
+
+## Reading handoff and compatibility checks / 阅读交接与兼容性核对
+
+The [host measurements](../CHANGELOG.md#reading-handoff) use project-created samples. We thank the qembian contributors for the MIT-licensed [ordinal](https://github.com/emgfc/qembian/blob/debcf0e8758983bef07d370a21ce4217b33b131b/tools/dso_ordinals.py) and [execution table](https://github.com/emgfc/qembian/blob/debcf0e8758983bef07d370a21ce4217b33b131b/tools/exec_table.py) tools used in isolated compatibility checks. We also thank afeimod for the focus-handling example in [nokia-an 0.4.3](https://github.com/afeimod/nokia-an/blob/ff7fae4adf604c02d13abdcf8385d05735a250ae/app/src/main/java/com/nokia/ultra/MainActivity.java) (GPL-3.0-only, design reference only).
+
+[续读测量](../CHANGELOG.md#reading-handoff)采用项目自造样例。感谢 qembian 贡献者提供两项 MIT 工具，供隔离核对导入序号与调用表。感谢 afeimod 提供失焦处理的设计参考。此次更新只发布项目撰写的说明，沿用 CC BY 4.0。第三方代码和素材均未随文分发，原许可保持不变。详见[上游记录](../upstream/UPSTREAM.md)。
